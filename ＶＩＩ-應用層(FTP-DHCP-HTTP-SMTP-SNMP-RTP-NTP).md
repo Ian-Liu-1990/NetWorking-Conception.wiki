@@ -117,11 +117,11 @@
 -------------------------------------
 ## Ｖ. 電子郵件相關定
 ### １. [ＳＭＴＰ]()，Simple Mail Transfer Protocol
-* 定義: 網際網路上相對簡單是**基於ASCII文字**傳送電子郵件的標準，**依據接收端地址送到所屬伺服器的信箱內儲存**，使用TCP,Port 25
+* 定義: 網際網路上相對簡單是**基於ASCII文字**傳送電子郵件的標準，[**２次SMTP，Client端到郵件Server，傳送郵件Server到接收郵件Server**]()，使用[**TCP，埠號２５**]()
 
 * 實現: 要為一個**給定的域名決定一個SMTP伺服器，需要使用DNS的MX記錄**。
 
-### ２. [ＰＯＰ３]()，Post Office Protocol
+### ２. [ＰＯＰ３]()，Post Office Protocol，[TCP，埠號１１０]()
 * 定義: 主要用於支援使用客戶端將郵件從遠端伺服器的信箱內讀出的通訊協定。 負責收
 
 ### ３. [ＩＭＡＰ]()，Internet Message Acccess Protocol
